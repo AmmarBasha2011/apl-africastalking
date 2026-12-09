@@ -3,7 +3,7 @@
  "package": "africastalking",
  "version": "1.0.0",
  "title": "مكتبة africastalking للغة APL",
- "description": "مكتبة africastalking للغة APL. كلمات عربية للغة APL تلف حزمة africastalking.",
+ "description": "التعامل مع خدمات Africa's Talking بأسماء عربية: الوصول للواجهة والتحقق من المبالغ.",
  "entry": "africastalking_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
